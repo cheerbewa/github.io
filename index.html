@@ -1,1 +1,1232 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CHEER-BEWA | One Platform. Endless Possibilities.</title>
+
+  <meta name="description" content="CHEER-BEWA connects people with products, services and businesses in one convenient marketplace.">
+  <meta name="theme-color" content="#071426">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="#home" class="brand" aria-label="CHEER-BEWA Home">
+        <span class="brand-icon" aria-hidden="true">✦</span>
+        <span>CHEER<span class="brand-accent">-BEWA</span></span>
+      </a>
+
+      <button class="menu-toggle"
+              id="menuToggle"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mainNav">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+
+      <nav class="main-nav"
+           id="mainNav"
+           aria-label="Main navigation">
+
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#services">Services</a>
+        <a href="#businesses">Businesses</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#about">About</a>
+
+      </nav>
+
+      <a href="#dashboard" class="button button-small header-cta">
+        Seller Dashboard
+      </a>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="container hero-content">
+
+        <span class="eyebrow">YOUR EVERYDAY MARKETPLACE</span>
+
+        <h1>
+          One Platform.<br>
+          <span class="gradient-text">Endless Possibilities.</span>
+        </h1>
+
+        <p class="hero-description">
+          Discover products, find trusted services and connect with
+          businesses — all in one place.
+        </p>
+
+        <form class="search-box" id="searchForm">
+
+          <label class="sr-only" for="marketSearch">
+            Search products, services and categories
+          </label>
+
+          <span class="search-icon" aria-hidden="true">⌕</span>
+
+          <input
+            type="search"
+            id="marketSearch"
+            placeholder="What are you looking for?"
+            aria-label="Search products and services"
+            autocomplete="off"
+          >
+
+          <button type="submit" class="button search-button">
+            Search
+          </button>
+
+        </form>
+
+        <p class="search-hint" id="searchMessage" aria-live="polite">
+          Explore products and services across different categories.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#products" class="button">Explore Products</a>
+          <a href="#services" class="button button-outline">Find Services</a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- QUICK CATEGORIES -->
+    <section class="section" id="categories">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">EXPLORE</span>
+          <h2>Discover What You Need</h2>
+          <p>Explore different categories in one marketplace.</p>
+        </div>
+
+        <div class="category-grid">
+
+          <a href="#products"
+             class="category-card searchable-card"
+             data-search="electronics phones computers laptops accessories">
+            <span class="category-icon" aria-hidden="true">▣</span>
+            <h3>Electronics</h3>
+            <p>Devices and technology</p>
+          </a>
+
+          <a href="#products"
+             class="category-card searchable-card"
+             data-search="fashion clothing shoes bags">
+            <span class="category-icon" aria-hidden="true">◇</span>
+            <h3>Fashion</h3>
+            <p>Style and accessories</p>
+          </a>
+
+          <a href="#products"
+             class="category-card searchable-card"
+             data-search="home furniture household appliances">
+            <span class="category-icon" aria-hidden="true">⌂</span>
+            <h3>Home & Living</h3>
+            <p>Things for your home</p>
+          </a>
+
+          <a href="#products"
+             class="category-card searchable-card"
+             data-search="vehicles cars motorcycles transport">
+            <span class="category-icon" aria-hidden="true">◈</span>
+            <h3>Vehicles</h3>
+            <p>Transport and mobility</p>
+          </a>
+
+          <a href="#services"
+             class="category-card searchable-card"
+             data-search="technology computer it networking software">
+            <span class="category-icon" aria-hidden="true">⌘</span>
+            <h3>Technology</h3>
+            <p>IT and digital services</p>
+          </a>
+
+          <a href="#services"
+             class="category-card searchable-card"
+             data-search="home repair construction maintenance">
+            <span class="category-icon" aria-hidden="true">⚒</span>
+            <h3>Home Services</h3>
+            <p>Repair and maintenance</p>
+          </a>
+
+          <a href="#services"
+             class="category-card searchable-card"
+             data-search="education training tutoring learning">
+            <span class="category-icon" aria-hidden="true">▤</span>
+            <h3>Education</h3>
+            <p>Learning and training</p>
+          </a>
+
+          <a href="#services"
+             class="category-card searchable-card"
+             data-search="business professional consulting">
+            <span class="category-icon" aria-hidden="true">◫</span>
+            <h3>Professional</h3>
+            <p>Business services</p>
+          </a>
+
+        </div>
+
+        <p class="empty-search"
+           id="emptySearch"
+           role="status"
+           aria-live="polite"
+           hidden>
+          Try another keyword or browse the categories above.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- PRODUCTS MARKETPLACE -->
+    <section class="section section-alt" id="products">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">PRODUCT MARKETPLACE</span>
+          <h2>Explore Products</h2>
+          <p>
+            Discover products offered by sellers in your community.
+            Find what you need in one place.
+          </p>
+        </div>
+
+        <div class="product-marketplace">
+
+          <div class="marketplace-toolbar">
+            <p class="marketplace-count">Product Marketplace</p>
+
+            <a href="#dashboard" class="button button-small">
+              + Become a Seller
+            </a>
+          </div>
+
+          <div class="product-grid" id="productGrid">
+            <!-- Approved product listings will appear here. -->
+          </div>
+
+          <div class="empty-state" id="productEmptyState">
+
+            <div class="empty-icon" aria-hidden="true">▣</div>
+
+            <h3>Be Among Our First Sellers</h3>
+
+            <p>
+              CHEER-BEWA is preparing its product marketplace.
+              Product listings will appear here as sellers join
+              and publish their genuine products.
+            </p>
+
+            <a href="#dashboard" class="button button-small">
+              Start Selling
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SERVICES MARKETPLACE -->
+    <section class="section" id="services">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">SERVICES MARKETPLACE</span>
+          <h2>Find the Right Services</h2>
+          <p>
+            Discover professional services and connect
+            with trusted local service providers.
+          </p>
+        </div>
+
+        <div class="service-grid">
+
+          <article class="service-card searchable-card"
+                   data-search="technology it computer networking wifi">
+            <span class="service-icon" aria-hidden="true">⌘</span>
+            <h3>IT & Technology</h3>
+            <p>Computer support, networking and digital solutions.</p>
+          </article>
+
+          <article class="service-card searchable-card"
+                   data-search="electrical installation repair maintenance">
+            <span class="service-icon" aria-hidden="true">ϟ</span>
+            <h3>Electrical Services</h3>
+            <p>Electrical installation, repair and maintenance.</p>
+          </article>
+
+          <article class="service-card searchable-card"
+                   data-search="solar energy installation maintenance">
+            <span class="service-icon" aria-hidden="true">☼</span>
+            <h3>Solar Energy</h3>
+            <p>Solar installation and renewable energy solutions.</p>
+          </article>
+
+          <article class="service-card searchable-card"
+                   data-search="security cctv camera installation">
+            <span class="service-icon" aria-hidden="true">◎</span>
+            <h3>Security & CCTV</h3>
+            <p>Security camera installation and maintenance.</p>
+          </article>
+
+          <article class="service-card searchable-card"
+                   data-search="construction building home repair">
+            <span class="service-icon" aria-hidden="true">⌂</span>
+            <h3>Construction</h3>
+            <p>Building, renovation and repair services.</p>
+          </article>
+
+          <article class="service-card searchable-card"
+                   data-search="education training tutoring">
+            <span class="service-icon" aria-hidden="true">▤</span>
+            <h3>Education & Training</h3>
+            <p>Skills development and professional learning.</p>
+          </article>
+
+        </div>
+
+        <div class="product-marketplace">
+
+          <div class="marketplace-toolbar">
+            <p class="marketplace-count">Service Provider Directory</p>
+
+            <a href="#dashboard" class="button button-small">
+              + Offer a Service
+            </a>
+          </div>
+
+          <div class="product-grid" id="serviceGrid">
+            <!-- Approved service listings will appear here. -->
+          </div>
+
+          <div class="empty-state compact-state"
+               id="serviceEmptyState">
+
+            <div class="empty-icon" aria-hidden="true">♧</div>
+
+            <h3>Be Among Our First Service Providers</h3>
+
+            <p>
+              CHEER-BEWA is preparing its services marketplace.
+              Service providers will be able to publish their
+              professional services and connect with customers.
+            </p>
+
+            <a href="#dashboard" class="button button-small">
+              Join as a Service Provider
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- BUSINESS DIRECTORY -->
+    <section class="section section-alt" id="businesses">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">BUSINESS DIRECTORY</span>
+          <h2>Discover Businesses</h2>
+          <p>
+            Explore local businesses, discover what they offer
+            and connect directly with business owners.
+          </p>
+        </div>
+
+        <div class="product-marketplace">
+
+          <div class="marketplace-toolbar">
+            <p class="marketplace-count">Business Directory</p>
+
+            <a href="#dashboard" class="button button-small">
+              + Register a Business
+            </a>
+          </div>
+
+          <div class="product-grid"
+               id="businessGrid"
+               aria-live="polite">
+            <!-- Genuine business profiles will appear here. -->
+          </div>
+
+          <div class="empty-state" id="businessEmptyState">
+
+            <div class="empty-icon" aria-hidden="true">◫</div>
+
+            <h3>Build Your Business Presence</h3>
+
+            <p>
+              CHEER-BEWA welcomes businesses of different sizes.
+              Create a business profile to introduce your company,
+              showcase your products and services, and connect
+              with potential customers.
+            </p>
+
+            <a href="#dashboard" class="button button-small">
+              Create a Business Profile
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">SIMPLE EXPERIENCE</span>
+          <h2>How CHEER-BEWA Works</h2>
+          <p>A simple way to discover and connect.</p>
+        </div>
+
+        <div class="steps-grid">
+
+          <article class="step-card">
+            <span class="step-number">01</span>
+            <h3>Discover</h3>
+            <p>Search for products, services and businesses.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">02</span>
+            <h3>Connect</h3>
+            <p>Contact sellers and service providers.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-number">03</span>
+            <h3>Complete</h3>
+            <p>Agree on the details and complete your transaction.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- WHY CHEER-BEWA -->
+    <section class="section section-alt" id="why-us">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">OUR PURPOSE</span>
+          <h2>Why CHEER-BEWA?</h2>
+          <p>One convenient place for everyday discovery and connection.</p>
+        </div>
+
+        <div class="benefit-grid">
+
+          <article class="benefit-card">
+            <span class="benefit-icon" aria-hidden="true">✦</span>
+            <h3>One Platform</h3>
+            <p>Explore products, services and businesses together.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="benefit-icon" aria-hidden="true">⌕</span>
+            <h3>Easy Discovery</h3>
+            <p>Find what you need through a simple search experience.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="benefit-icon" aria-hidden="true">◎</span>
+            <h3>Trust Matters</h3>
+            <p>Our platform is designed with safety and accountability in mind.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="benefit-icon" aria-hidden="true">↗</span>
+            <h3>Business Opportunities</h3>
+            <p>Help buyers and service providers connect.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- MARKETPLACE ONBOARDING -->
+    <section class="section" id="join">
+      <div class="container">
+
+        <div class="join-panel">
+
+          <span class="eyebrow">JOIN CHEER-BEWA</span>
+
+          <h2>Become Part of Our Marketplace</h2>
+
+          <p>
+            Whether you want to discover products, sell items,
+            offer professional services or grow your business,
+            there is a place for you on CHEER-BEWA.
+          </p>
+
+          <div class="join-options">
+
+            <a href="#products" class="join-option">
+              <span aria-hidden="true">🛍️</span>
+              <strong>Join as a Buyer</strong>
+              <small>Discover products and services.</small>
+            </a>
+
+            <a href="#dashboard" class="join-option">
+              <span aria-hidden="true">📦</span>
+              <strong>Join as a Seller</strong>
+              <small>Showcase products for customers.</small>
+            </a>
+
+            <a href="#dashboard" class="join-option">
+              <span aria-hidden="true">🛠️</span>
+              <strong>Join as a Service Provider</strong>
+              <small>Promote your professional services.</small>
+            </a>
+
+            <a href="#businesses" class="join-option">
+              <span aria-hidden="true">🏢</span>
+              <strong>Register a Business</strong>
+              <small>Build your business presence.</small>
+            </a>
+
+          </div>
+
+          <p class="join-note">
+            Sellers and service providers can submit listings
+            through the demonstration dashboard below.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SELLER DASHBOARD -->
+    <section class="section section-alt" id="dashboard">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">SELLER CENTER</span>
+          <h2>Marketplace Dashboard</h2>
+          <p>
+            Submit your products and services and manage
+            your listing information in one place.
+          </p>
+        </div>
+
+        <div class="dashboard-notice" role="note">
+          <strong>Prototype Notice</strong>
+          <p>
+            This is a demonstration dashboard. Listings are saved
+            locally on this browser for testing. They are not yet
+            submitted to a live marketplace or reviewed by an admin.
+          </p>
+        </div>
+
+        <!-- DASHBOARD NAVIGATION -->
+        <div class="dashboard-tabs" role="group"
+             aria-label="Dashboard sections">
+
+          <button type="button"
+                  class="dashboard-tab active"
+                  data-dashboard-tab="product">
+            + Add Product
+          </button>
+
+          <button type="button"
+                  class="dashboard-tab"
+                  data-dashboard-tab="service">
+            + Add Service
+          </button>
+
+          <button type="button"
+                  class="dashboard-tab"
+                  data-dashboard-tab="listings">
+            My Listings
+          </button>
+
+        </div>
+
+
+        
+<!-- ADD PRODUCT PANEL -->
+<div class="dashboard-panel"
+     id="productPanel"
+     data-dashboard-panel="product">
+
+
+          <div class="dashboard-panel-heading">
+            <h3>Add a Product</h3>
+            <p>Enter accurate information about the product you offer.</p>
+          </div>
+
+          <form id="productForm" class="listing-form">
+
+            <div class="form-group">
+              <label for="productName">Product Name *</label>
+              <input type="text"
+                     id="productName"
+                     name="productName"
+                     maxlength="80"
+                     placeholder="Example: Samsung Smartphone"
+                     required>
+            </div>
+
+            <div class="form-group">
+              <label for="productCategory">Product Category *</label>
+              <select id="productCategory"
+                      name="productCategory"
+                      required>
+                <option value="">Choose a category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Fashion">Fashion</option>
+                <option value="Home & Living">Home & Living</option>
+                <option value="Vehicles">Vehicles</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="productDescription">Description *</label>
+              <textarea id="productDescription"
+                        name="productDescription"
+                        rows="4"
+                        maxlength="1000"
+                        placeholder="Describe the product, condition and important details."
+                        required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="productPrice">Price (ETB) *</label>
+              <input type="number"
+                     id="productPrice"
+                     name="productPrice"
+                     min="0"
+                     step="0.01"
+                     placeholder="Enter price in ETB"
+                     required>
+            </div>
+
+            <div class="form-group">
+              <label for="productLocation">Location *</label>
+              <input type="text"
+                     id="productLocation"
+                     name="productLocation"
+                     maxlength="100"
+                     placeholder="City or town"
+                     required>
+            </div>
+
+            <div class="form-group">
+              <label for="productContact">Contact Number *</label>
+              <input type="tel"
+                     id="productContact"
+                     name="productContact"
+                     maxlength="25"
+                     placeholder="Your contact number"
+                     required>
+            </div>
+
+            <div class="form-group">
+              <label for="productImage">Product Image</label>
+              <input type="file"
+                     id="productImage"
+                     name="productImage"
+                     accept="image/jpeg,image/png,image/webp">
+              <small>JPG, PNG or WebP image. Maximum 2 MB.</small>
+            </div>
+
+            <div class="form-group">
+              <label for="productAvailability">Availability *</label>
+              <select id="productAvailability"
+                      name="productAvailability"
+                      required>
+                <option value="">Choose availability</option>
+                <option value="Available">Available</option>
+                <option value="Out of Stock">Out of Stock</option>
+              </select>
+            </div>
+
+            <button type="submit" class="button">
+              Submit Product Listing
+            </button>
+
+            <p class="form-feedback"
+               id="productFormMessage"
+               aria-live="polite"></p>
+
+          </form>
+        </div>
+
+
+        <!-- ADD SERVICE PANEL -->
+        <div class="dashboard-panel"
+             id="servicePanel"
+             data-dashboard-panel="service"
+             hidden>
+
+          <div class="dashboard-panel-heading">
+            <h3>Add a Service</h3>
+            <p>Describe your professional service accurately.</p>
+          </div>
+
+          <form id="serviceForm" class="listing-form">
+
+            <div class="form-group">
+              <label for="serviceName">Service Name *</label>
+              <input type="text"
+                     id="serviceName"
+                     name="serviceName"
+                     maxlength="80"
+                     placeholder="Example: CCTV Installation"
+                     required>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceCategory">Service Category *</label>
+              <select id="serviceCategory"
+                      name="serviceCategory"
+                      required>
+                <option value="">Choose a category</option>
+                <option value="IT & Technology">IT & Technology</option>
+                <option value="Electrical Services">Electrical Services</option>
+                <option value="Solar Energy">Solar Energy</option>
+                <option value="Security & CCTV">Security & CCTV</option>
+                <option value="Construction">Construction</option>
+                <option value="Education & Training">Education & Training</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceDescription">Description *</label>
+              <textarea id="serviceDescription"
+                        name="serviceDescription"
+                        rows="4"
+                        maxlength="1000"
+                        placeholder="Explain what your service includes."
+                        required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="servicePricingType">Pricing Type *</label>
+              <select id="servicePricingType"
+                      name="servicePricingType"
+                      required>
+                <option value="">Choose pricing type</option>
+                <option value="Fixed">Fixed Price</option>
+                <option value="Hourly">Hourly Rate</option>
+                <option value="Negotiable">Negotiable</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="servicePrice">Price (ETB)</label>
+              <input type="number"
+                     id="servicePrice"
+                     name="servicePrice"
+                     min="0"
+                     step="0.01"
+                     placeholder="Leave blank if negotiable">
+              <small>Required for Fixed and Hourly pricing.</small>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceLocation">Location *</label>
+              <input type="text"
+                     id="serviceLocation"
+                     name="serviceLocation"
+                     maxlength="100"
+                     placeholder="Your city or town"
+                     required>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceCoverage">Service Coverage *</label>
+              <input type="text"
+                     id="serviceCoverage"
+                     name="serviceCoverage"
+                     maxlength="150"
+                     placeholder="Areas where you provide services"
+                     required>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceContact">Contact Number *</label>
+              <input type="tel"
+                     id="serviceContact"
+                     name="serviceContact"
+                     maxlength="25"
+                     placeholder="Your contact number"
+                     required>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceImage">Work Sample Image</label>
+              <input type="file"
+                     id="serviceImage"
+                     name="serviceImage"
+                     accept="image/jpeg,image/png,image/webp">
+              <small>JPG, PNG or WebP image. Maximum 2 MB.</small>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceAvailability">Availability *</label>
+              <select id="serviceAvailability"
+                      name="serviceAvailability"
+                      required>
+                <option value="">Choose availability</option>
+                <option value="Available">Available</option>
+                <option value="Unavailable">Currently Unavailable</option>
+              </select>
+            </div>
+
+            <button type="submit" class="button">
+              Submit Service Listing
+            </button>
+
+            <p class="form-feedback"
+               id="serviceFormMessage"
+               aria-live="polite"></p>
+
+          </form>
+        </div>
+
+
+        <!-- MY LISTINGS PANEL -->
+        <div class="dashboard-panel"
+             id="listingsPanel"
+             data-dashboard-panel="listings"
+             hidden>
+
+          <div class="dashboard-panel-heading">
+            <h3>My Listings</h3>
+            <p>View the listings saved in this browser.</p>
+          </div>
+
+          <div class="listing-summary">
+
+            <div class="listing-summary-card">
+              <strong id="totalListings">0</strong>
+              <span>Total</span>
+            </div>
+
+            <div class="listing-summary-card">
+              <strong id="pendingListings">0</strong>
+              <span>Pending</span>
+            </div>
+
+            <div class="listing-summary-card">
+              <strong id="approvedListings">0</strong>
+              <span>Approved</span>
+            </div>
+
+            <div class="listing-summary-card">
+              <strong id="rejectedListings">0</strong>
+              <span>Rejected</span>
+            </div>
+
+          </div>
+
+          <div class="my-listings" id="myListings">
+
+            <div class="empty-state">
+              <div class="empty-icon" aria-hidden="true">▤</div>
+              <h3>No Listings Yet</h3>
+              <p>
+                Your submitted product and service listings
+                will appear here.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- TRUST & SAFETY -->
+    <section class="section section-alt" id="trust">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">SAFETY FIRST</span>
+          <h2>Your Safety Matters</h2>
+          <p>
+            Trust is essential to a better marketplace.
+            We are building responsible systems to help
+            users connect with greater confidence.
+          </p>
+        </div>
+
+        <div class="trust-grid">
+
+          <article class="trust-card">
+            <span class="trust-icon" aria-hidden="true">✓</span>
+            <h3>Transparent Verification</h3>
+            <p>
+              Verification will clearly show which information
+              or documents have been checked. A verified profile
+              does not guarantee a seller or service provider.
+            </p>
+          </article>
+
+          <article class="trust-card">
+            <span class="trust-icon" aria-hidden="true">⚑</span>
+            <h3>Report & Moderation</h3>
+            <p>
+              Reporting, blocking and moderation tools will help
+              address suspicious listings, misleading information
+              and inappropriate behavior.
+            </p>
+          </article>
+
+          <article class="trust-card">
+            <span class="trust-icon" aria-hidden="true">◇</span>
+            <h3>Privacy Protection</h3>
+            <p>
+              We aim to collect only necessary information,
+              handle personal data responsibly and protect
+              users' privacy.
+            </p>
+          </article>
+
+          <article class="trust-card">
+            <span class="trust-icon" aria-hidden="true">₿</span>
+            <h3>Safer Transactions</h3>
+            <p>
+              Buyers and sellers should agree on payment,
+              delivery and product or service details before
+              completing a transaction.
+            </p>
+          </article>
+
+          <article class="trust-card">
+            <span class="trust-icon" aria-hidden="true">☆</span>
+            <h3>Authentic Reviews</h3>
+            <p>
+              Our planned review system will prioritize genuine
+              feedback from completed transactions rather than
+              unverified ratings.
+            </p>
+          </article>
+
+          <article class="trust-card">
+            <span class="trust-icon" aria-hidden="true">!</span>
+            <h3>User Awareness</h3>
+            <p>
+              Avoid suspicious payment requests, never share
+              passwords or verification codes, and report
+              unusual activity.
+            </p>
+          </article>
+
+        </div>
+
+        <div class="trust-note">
+          <strong>Important Safety Notice</strong>
+          <p>
+            Always verify products, sellers and service providers
+            before making payments. Do not share passwords or
+            sensitive personal information. A profile, review or
+            verification mark is not a guarantee of transaction
+            safety. At launch, payments will be arranged directly
+            between users.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- LEARNING & COMMUNITY -->
+    <section class="section" id="learning">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">KNOWLEDGE & GROWTH</span>
+          <h2>Learn. Grow. Connect.</h2>
+          <p>
+            Beyond buying and selling, CHEER-BEWA aims to
+            create opportunities for knowledge sharing,
+            skill development and community connection.
+          </p>
+        </div>
+
+        <div class="learning-panel">
+
+          <span class="coming-soon">FUTURE DEVELOPMENT</span>
+
+          <div class="learning-grid">
+
+            <article class="learning-card">
+              <span class="learning-icon" aria-hidden="true">▤</span>
+              <h3>Digital Skills</h3>
+              <p>
+                Explore practical digital knowledge,
+                technology guides and learning resources.
+              </p>
+            </article>
+
+            <article class="learning-card">
+              <span class="learning-icon" aria-hidden="true">◇</span>
+              <h3>Business Knowledge</h3>
+              <p>
+                Discover ideas and resources that support
+                entrepreneurship and business growth.
+              </p>
+            </article>
+
+            <article class="learning-card">
+              <span class="learning-icon" aria-hidden="true">◎</span>
+              <h3>Community Sharing</h3>
+              <p>
+                Share useful ideas, experiences and
+                knowledge with other community members.
+              </p>
+            </article>
+
+          </div>
+
+          <p class="learning-note">
+            Learning and community features are planned
+            for a future phase of CHEER-BEWA.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ABOUT CHEER-BEWA -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">ABOUT CHEER-BEWA</span>
+          <h2>One Platform. Endless Possibilities.</h2>
+          <p>
+            Bringing products, services and businesses
+            closer to the people who need them.
+          </p>
+        </div>
+
+        <div class="about-content">
+
+          <div class="about-intro">
+            <h3>Our Vision</h3>
+            <p>
+              To build an accessible digital marketplace where
+              people and businesses can discover opportunities,
+              connect with one another and grow.
+            </p>
+          </div>
+
+          <div class="about-details">
+
+            <div class="about-item">
+              <h3>Our Mission</h3>
+              <p>
+                Make it easier for people to discover products,
+                find services and connect with local businesses
+                through one mobile-friendly platform.
+              </p>
+            </div>
+
+            <div class="about-item">
+              <h3>Our Approach</h3>
+              <p>
+                Start with a simple, inclusive experience,
+                prioritize usability and build trust through
+                responsible marketplace practices.
+              </p>
+            </div>
+
+            <div class="about-item">
+              <h3>Our Values</h3>
+              <p>
+                Accessibility, transparency, respect,
+                innovation and responsible growth.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CUSTOMER SUPPORT & CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">CUSTOMER SUPPORT</span>
+          <h2>How Can We Help You?</h2>
+          <p>
+            Have a question, suggestion or business inquiry?
+            We want to hear from you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+
+          <article class="contact-card">
+            <span class="contact-icon" aria-hidden="true">✉</span>
+            <h3>General Support</h3>
+            <p>
+              Get help with marketplace questions,
+              account information and general inquiries.
+            </p>
+            <span class="contact-status">Contact channel coming soon</span>
+          </article>
+
+          <article class="contact-card">
+            <span class="contact-icon" aria-hidden="true">▣</span>
+            <h3>Business Inquiries</h3>
+            <p>
+              Interested in partnerships, business registration
+              or joining the CHEER-BEWA marketplace?
+            </p>
+            <span class="contact-status">Business support coming soon</span>
+          </article>
+
+          <article class="contact-card">
+            <span class="contact-icon" aria-hidden="true">◇</span>
+            <h3>Feedback & Suggestions</h3>
+            <p>
+              Share ideas that can help us improve
+              the marketplace experience.
+            </p>
+            <span class="contact-status">Feedback channel coming soon</span>
+          </article>
+
+        </div>
+
+        <div class="contact-bottom">
+          <p>CHEER-BEWA — One Platform. Endless Possibilities.</p>
+
+          <a href="#home" class="button button-outline">
+            Back to Top ↑
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <div class="footer-main">
+
+        <div class="footer-brand-area">
+          <a href="#home"
+             class="brand footer-brand"
+             aria-label="CHEER-BEWA Home">
+
+            <span class="brand-icon" aria-hidden="true">✦</span>
+            <span>CHEER<span class="brand-accent">-BEWA</span></span>
+          </a>
+
+          <p class="footer-tagline">
+            One Platform. Endless Possibilities.
+          </p>
+
+          <p class="footer-description">
+            Discover products, find services and connect
+            with businesses in one accessible marketplace.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <nav class="footer-links" aria-label="Explore navigation">
+            <a href="#products">Products</a>
+            <a href="#services">Services</a>
+            <a href="#businesses">Businesses</a>
+            <a href="#categories">Categories</a>
+          </nav>
+        </div>
+
+        <div class="footer-column">
+          <h3>CHEER-BEWA</h3>
+          <nav class="footer-links" aria-label="Company navigation">
+            <a href="#about">About Us</a>
+            <a href="#join">Join Marketplace</a>
+            <a href="#dashboard">Seller Dashboard</a>
+            <a href="#learning">Learning</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+
+        <div class="footer-column">
+          <h3>Trust</h3>
+          <nav class="footer-links" aria-label="Trust navigation">
+            <a href="#trust">Trust & Safety</a>
+            <a href="#contact">Get Support</a>
+          </nav>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p class="copyright">
+          © <span id="currentYear"></span>
+          CHEER-BEWA. All rights reserved.
+        </p>
+
+        <a href="#home" class="footer-top-link">
+          Back to Top ↑
+        </a>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
